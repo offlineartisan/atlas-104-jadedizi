@@ -1,10 +1,16 @@
 # atlas-104-jadedizi
 
-Physically modeled Chinese bamboo flute (dizi) with membrane/bamboo resonance
+**Bamboo film** · Play a bamboo flute with a buzzing membrane.
+
+![Atlas 104 Bamboo film CLAP editor with Jet, Membrane, Breath and Bore controls](docs/screenshot.png)
+
+[More in Voices and winds](https://github.com/offlineartisan/gedk-atlas#voices-and-winds) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [lipd/JadeDizi](https://github.com/lipd/JadeDizi) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Physically modeled Chinese bamboo flute (dizi) with membrane/bamboo resonance
 
 ## Download (Linux & macOS CLAP)
 
