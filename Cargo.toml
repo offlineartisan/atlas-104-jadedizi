@@ -1,6 +1,6 @@
 [package]
 name = "atlas-104-jadedizi"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Physically modeled Chinese bamboo flute (dizi) with membrane/bamboo resonance"
